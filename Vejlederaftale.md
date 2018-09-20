@@ -5,7 +5,7 @@ Til enhver tid kan denne samarbejdsaftale om diskuteres og revurderes på baggru
 ## Mødetid og -sted
 Tirsdage 10.15-11.00 i projektlokalet
 
-##Forberedelse
+## Forberedelse
 Emner som vejleder skal undersøge inden mødet, skal uploades på GitHUB dagen inden et møde inden kl 12.00
 
 ## Fremmøde og afbud
@@ -17,4 +17,7 @@ Det forventes at alle møder op til dette møde. Ved fravær forventes det at de
  * Vejleder forventer at vi opsøger ham, hvis vi har problemer. Men han vil gribe ind, hvis han kan se at gruppen kommer i store problemer.
  * Vejleder forventer at gruppen siger til, hvis gruppen er utilfreds med vejledningen.
 
-Dokumenter, vejlederen skal kunne se, uploades til GitHUB.
+## Kommunikation
+
+ * Dokumenter, vejlederen skal kunne se, uploades til GitHUB.
+ * Til email benyttes SDU addresser.
