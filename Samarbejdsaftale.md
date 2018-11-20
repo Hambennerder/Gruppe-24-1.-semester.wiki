@@ -14,6 +14,8 @@ Målet med projektet er at alle har bidraget til et godt og gennemarbejdet proje
 Det forventes at folk siger til/spørger om hjælp, hvis der er problemer med en opgave.
 Alle bidrager med hvad de kan. Det betyder også at man møder op til projektmøderne.
 
+Internt bestemte deadlines i forbindelse med projektarbejdet skal overholdes. Hvis ikke dette er tilfældet skal gruppen informeres om at man ikke når at blive færdig med sin del. Dette skal ske så hurtigt som muligt, altså ikke på dagen eller dagen før.
+
 ### Sanktioner
 
 Hvis man ikke overholder de forpligtelser man har i forbindelse med projektet, vil de øvrige gruppemedlemmer tage det op til et af vores møder, så der kan findes en løsning.
@@ -25,8 +27,6 @@ Hvis dette ikke fører til forbedring, vil det tages videre til vejlederen.
 ### Møder
 
 Vi har mødepligt, medmindre andet er aftalt. 
-
-
 
 ### Mødetid
 
@@ -41,6 +41,8 @@ Der kan komme omstændigheder hvor vi er lempelige med vores aftalte tider, såf
 ### Fraværende parts ansvar.
 
 Ved fravær er det den fraværende part, som er ansvarlig for at læse gruppelogbogen, og derved opdatere sig om, hvad der er sket. Hvis der her er foretaget ændringer i samarbejdsaftalen, vil det tages op på næste projektmøde.
+
+Det er den fraværende parts ansvar at gruppen ved, hvor det arbejde man har lavet, kan findes.
 
 ### For sent fremmøde
 
