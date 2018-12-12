@@ -18,6 +18,8 @@ Integrer levelsystem
 
 tilføj enter som send button - Joakim
 
+Gør sådan at man ikke kan direkte choose 1 - Joakim
+
 
 Fremmøde
 -	
